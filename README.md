@@ -75,7 +75,7 @@ Frontend-разработчик, ориентированный на созда�
   </a>
 </p>
 
-- Telegram: https://t.me/yeahitsDuckBoy
+- Telegram: https://t.me/shchennikovd
 - GitHub: https://github.com/shchennikovd
 - Email: shchennikovdp@yandex.ru
 
