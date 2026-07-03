@@ -1,4 +1,4 @@
-<h1 align="center">Привет всем, меня зовут Дима👋</h1>
+<h1 align="center">Привет всем, меня зовут Дима 👋</h1>
 
 <p align="center">
   Frontend Developer
@@ -24,42 +24,88 @@
 
 Frontend-разработчик, ориентированный на создание удобных, быстрых и масштабируемых интерфейсов.
 
-Работаю с JavaScript и TypeScript, уделяю внимание архитектуре приложений, качеству кода и пользовательскому опыту. Интересно не просто реализовывать интерфейсы, а понимать продуктовую логику, взаимодействие между модулями и поведение приложения в реальных сценариях.
+Работаю с JavaScript и TypeScript, уделяю внимание архитектуре приложений, качеству кода и пользовательскому опыту. Интересно не только реализовывать интерфейсы, но и понимать продуктовые требования, взаимодействие frontend с backend и создавать решения, удобные для пользователей.
 
-Комфортно работаю с DOM, асинхронностью, REST API, компонентным подходом и сложной UI-логикой.  
-Постоянно улучшаю навыки разработки и изучаю современные подходы к построению frontend-приложений.
+Есть опыт коммерческой frontend-разработки, а также командной разработки React-приложений с использованием Git и REST API. Помимо реализации функциональности активно участвую в обсуждении UX/UI и поиске удобных пользовательских сценариев.
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 AI Task Manager
+
+Командный проект по разработке веб-приложения для управления задачами с интеграцией искусственного интеллекта.
+
+**Стек:** React • TypeScript • Vite • Tailwind CSS • REST API
+
+- Автор концепции проекта
+- Frontend-разработка
+- Интеграция frontend с backend
+- UX/UI
+
+➡️ Repository: https://github.com/shchennikovd/Task-Manager
+
+---
+
+### 🏥 Medical Clinic Website
+
+Коммерческая разработка сайта медицинской клиники.
+
+**Стек:** HTML • CSS • JavaScript • Git • Figma
+
+- Верстка новых страниц
+- Адаптивная верстка
+- Небольшие клиентские сценарии на JavaScript
+- UX/UI улучшения
+
+➡️ Repository: https://github.com/shchennikovd/clinic_dr_param/tree/main
 
 ---
 
 ## 🚀 Skills
 
 ### Frontend
+
 - JavaScript (ES6+)
 - TypeScript
 - React
 - HTML5 / CSS3
+- Semantic HTML
 - Responsive & Adaptive Design
 - DOM API
+- Fetch API
 - REST API
-- Async/Await
+- LocalStorage
+- Async / Await
 - Работа с формами и валидацией
-- SPA architecture
+- SPA Architecture
 
 ### Tools
+
 - Git / GitHub
 - npm
 - Vite
 - Figma
 
+### AI Tools
+
+- GPT-5
+- Gemini 2.5 Pro
+- Claude 4
+- GitHub Copilot
+- Google AI Studio
+- Continue (Gemini API)
+
 ---
 
 ## 📈 Focus Areas
 
-- Архитектуру frontend-приложений
+- Архитектура frontend-приложений
 - Продвинутый TypeScript
 - Производительность React-приложений
 - Паттерны проектирования
-- Масштабирование frontend-кода
+- Командная разработка
+- UX/UI
 
 ---
 
@@ -67,15 +113,14 @@ Frontend-разработчик, ориентированный на созда�
 
 <p align="left">
   <a href="https://github.com/shchennikovd">
-    <img src="https://skillicons.dev/icons?i=github" width="40" />
+    <img src="https://cdn.simpleicons.org/github" width="40" />
   </a>
-  
-  <a href="https://discord.gg/kmfJMjDj">
-    <img src="https://skillicons.dev/icons?i=discord" width="40" />
+
+  <a href="https://t.me/shchennikovd">
+    <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="40" />
   </a>
 </p>
 
-- Telegram: https://t.me/shchennikovd
 - GitHub: https://github.com/shchennikovd
 - Email: shchennikovdp@yandex.ru
 
@@ -83,7 +128,7 @@ Frontend-разработчик, ориентированный на созда�
 
 ## 💼 Status
 
-🟢 Open to work
+🟢 Looking for Frontend Internship
 
 ---
 
