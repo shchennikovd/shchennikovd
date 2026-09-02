@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Разработка интерфейсов • JavaScript • TypeScript • React
+  JavaScript • TypeScript • React
 </p>
 
 ---
@@ -22,28 +22,36 @@
 
 ## 👨‍💻 About Me
 
-Frontend-разработчик, ориентированный на создание удобных, быстрых и масштабируемых интерфейсов.
+Frontend-разработчик, развивающийся в направлении **React и TypeScript**.
 
-Работаю с JavaScript и TypeScript, уделяю внимание архитектуре приложений, качеству кода и пользовательскому опыту. Интересно не только реализовывать интерфейсы, но и понимать продуктовые требования, взаимодействие frontend с backend и создавать решения, удобные для пользователей.
+Интересуюсь не только созданием интерфейсов, но и архитектурой приложений, бизнес-логикой и взаимодействием frontend с backend. В своих проектах стараюсь разделять UI и логику приложения и проектировать код так, чтобы его было проще развивать и поддерживать.
 
-Есть опыт коммерческой frontend-разработки и командной разработки React-приложений с использованием Git и REST API. Помимо реализации функциональности предлагаю улучшения UX/UI и участвую в проектировании удобных пользовательских сценариев.
+Есть опыт коммерческой frontend-разработки и командной разработки React-приложений. Сейчас основной фокус — развитие инженерного подхода к созданию frontend-приложений.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🤖 AI Task Manager
+### 🎓 ThesisFlow
 
-Командный проект по разработке веб-приложения для управления задачами с интеграцией искусственного интеллекта.
+SPA для управления процессом сдачи выпускных квалификационных работ с двумя ролями пользователей — **студентом и руководителем**.
 
-**Стек:** React • TypeScript • Vite • Tailwind CSS • REST API
+Главный акцент проекта — не CRUD, а проектирование сложной бизнес-логики и архитектуры frontend-приложения. Статусы этапов управляются через **State Machine**, права доступа учитывают роль и Ownership, а бизнес-логика изолирована от React-компонентов.
 
-- Автор идеи проекта
-- Frontend-разработка
-- Интеграция frontend с backend
-- UX/UI
+**Стек:** TypeScript • React • Vite • TanStack Query • Zod • MSW • Vitest • Tailwind CSS
 
-➡️ Repository: https://github.com/shchennikovd/Task-Manager
+**Ключевые особенности:**
+
+- Headless-подход с отделением бизнес-логики от UI
+- State Machine для управления переходами этапов
+- RBAC и проверка Ownership
+- FSD-подобное разделение слоёв приложения
+- TanStack Query для server state
+- Zod для runtime-валидации
+- MSW для автономного mock API
+- Unit-тестирование бизнес-логики с Vitest
+
+🌍 [Live Demo](https://thesis-flow-ashy.vercel.app/) · ➡️ [Repository](https://github.com/shchennikovd/thesis-flow)
 
 ---
 
@@ -53,12 +61,13 @@ Frontend-разработчик, ориентированный на созда�
 
 **Стек:** HTML • CSS • JavaScript • Git • Figma
 
-- Верстка новых страниц
-- Адаптивная верстка
-- Небольшие клиентские сценарии на JavaScript
+- Разработка новых страниц по макетам
+- Адаптивная и кроссбраузерная верстка
+- Клиентские сценарии на JavaScript
 - Предложение и внедрение UX/UI-улучшений
+- Работа с Git и макетами в Figma
 
-➡️ Repository: https://github.com/shchennikovd/clinic_dr_param/tree/main
+➡️ [Repository](https://github.com/shchennikovd/clinic_dr_param/tree/main)
 
 ---
 
@@ -75,10 +84,18 @@ Frontend-разработчик, ориентированный на созда�
 - REST API
 - Fetch API
 - DOM API
-- LocalStorage
 - Async / Await
 - Работа с формами и валидацией
 - SPA Architecture
+
+### Architecture & Data
+
+- Domain Modeling
+- State Machine
+- Server State
+- REST API
+- Разделение бизнес-логики и UI
+- Feature-Sliced Design
 
 ### Tools
 
@@ -87,24 +104,17 @@ Frontend-разработчик, ориентированный на созда�
 - Vite
 - Figma
 
-### AI Tools
-
-- GPT-5-5
-- Gemini 2.5 Pro
-- Claude 4 Sonnet
-- GitHub Copilot
-- Google AI Studio
-- Continue (Gemini API)
-
 ---
 
 ## 📈 Focus Areas
 
 - Архитектура frontend-приложений
-- Продвинутый TypeScript
-- Производительность React-приложений
-- Паттерны проектирования
-- Командная разработка
+- TypeScript и типобезопасность
+- React
+- Бизнес-логика и domain modeling
+- Работа с REST API
+- Управление server state
+- Тестирование frontend-приложений
 - UX/UI
 
 ---
